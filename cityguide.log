@@ -1,0 +1,207 @@
+2026-12-20 14:05:44,285 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:06:02,650 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:06:03,613 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=22.7203616&longitude=75.8681996&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max&timezone=auto&forecast_days=3 "HTTP/1.1 200 OK"
+2026-12-20 14:06:36,951 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:06:38,370 | INFO | httpx | HTTP Request: POST https://overpass-api.de/api/interpreter "HTTP/1.1 406 Not Acceptable"
+2026-12-20 14:08:21,004 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:08:21,589 | INFO | httpx | HTTP Request: POST https://overpass-api.de/api/interpreter "HTTP/1.1 406 Not Acceptable"
+2026-12-20 14:10:16,390 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:10:17,098 | INFO | httpx | HTTP Request: POST https://overpass-api.de/api/interpreter "HTTP/1.1 406 Not Acceptable"
+2026-12-20 14:10:57,555 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:10:58,216 | INFO | httpx | HTTP Request: POST https://overpass-api.de/api/interpreter "HTTP/1.1 406 Not Acceptable"
+2026-12-20 14:15:14,036 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:15:14,665 | INFO | httpx | HTTP Request: POST https://overpass-api.de/api/interpreter "HTTP/1.1 502 Bad Gateway"
+2026-12-20 14:21:36,318 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Indore%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:29:31,930 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Indore%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:30:11,291 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Dewas%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+2026-12-20 14:31:48,774 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Dewas%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:33:30,562 | INFO | cityguideai.agent | ========== AGENT STARTED ==========
+2026-12-20 14:33:30,564 | INFO | cityguideai.agent | User input: 
+        User city: Indore
+
+        User question: best place to hangout my sunday with friends and have fun
+        
+2026-12-20 14:33:30,566 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:33:31,427 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:33:31,446 | INFO | cityguideai.agent | Tool requested: places_tool | Arguments: {'city': 'Indore'}
+2026-12-20 14:33:31,446 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:33:31,460 | INFO | cityguideai.agent | Tool execution started: places_tool
+2026-12-20 14:33:32,844 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Indore%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:33:32,846 | INFO | cityguideai.agent | Tool execution successful: places_tool | Duration: 1.39s
+2026-12-20 14:33:32,849 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:33:33,427 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:33:33,446 | INFO | cityguideai.agent | Tool requested: weather_tool | Arguments: {'city': 'Indore'}
+2026-12-20 14:33:33,446 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:33:33,449 | INFO | cityguideai.agent | Tool execution started: weather_tool
+2026-12-20 14:33:33,630 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Indore&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:33:34,599 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=22.7203616&longitude=75.8681996&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max&timezone=auto&forecast_days=3 "HTTP/1.1 200 OK"
+2026-12-20 14:33:34,599 | INFO | cityguideai.agent | Tool execution successful: weather_tool | Duration: 1.15s
+2026-12-20 14:33:34,599 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:33:36,275 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:33:36,291 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:33:36,293 | INFO | cityguideai.agent | ========== AGENT COMPLETED ==========
+2026-12-20 14:36:25,540 | INFO | cityguideai.agent | ========== AGENT STARTED ==========
+2026-12-20 14:36:25,542 | INFO | cityguideai.agent | User input: 
+        User city: pune
+
+        User question: best place to hangout my sunday with friends and have fun
+        
+2026-12-20 14:36:25,544 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:36:26,285 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:36:26,292 | INFO | cityguideai.agent | Tool requested: places_tool | Arguments: {'city': 'Pune'}
+2026-12-20 14:36:26,293 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:36:26,297 | INFO | cityguideai.agent | Tool execution started: places_tool
+2026-12-20 14:36:27,829 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Pune%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:36:27,831 | INFO | cityguideai.agent | Tool execution successful: places_tool | Duration: 1.54s
+2026-12-20 14:36:27,833 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:36:28,977 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:36:28,985 | INFO | cityguideai.agent | Tool requested: weather_tool | Arguments: {'city': 'Pune'}
+2026-12-20 14:36:28,985 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:36:28,990 | INFO | cityguideai.agent | Tool execution started: weather_tool
+2026-12-20 14:36:29,988 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Pune&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:36:30,924 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=18.5213738&longitude=73.8545071&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max&timezone=auto&forecast_days=3 "HTTP/1.1 200 OK"
+2026-12-20 14:36:30,924 | INFO | cityguideai.agent | Tool execution successful: weather_tool | Duration: 1.94s
+2026-12-20 14:36:30,924 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:36:32,531 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:36:32,539 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:36:32,541 | INFO | cityguideai.agent | ========== AGENT COMPLETED ==========
+2026-12-20 14:39:04,038 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22pune%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:39:17,807 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22pune%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+2026-12-20 14:39:51,996 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=pune&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:40:10,643 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Pune&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:40:11,615 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=18.5213738&longitude=73.8545071&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max&timezone=auto&forecast_days=3 "HTTP/1.1 200 OK"
+2026-12-20 14:40:28,596 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22pune%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 200 OK"
+2026-12-20 14:41:10,418 | INFO | cityguideai.agent | ========== AGENT STARTED ==========
+2026-12-20 14:41:10,418 | INFO | cityguideai.agent | User input: 
+        User city: mumbai
+
+        User question: best place to hangout my sunday with friends and have fun
+        
+2026-12-20 14:41:10,418 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:41:11,235 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:41:11,235 | INFO | cityguideai.agent | Tool requested: places_tool | Arguments: {'city': 'Mumbai'}
+2026-12-20 14:41:11,235 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:41:11,235 | INFO | cityguideai.agent | Tool execution started: places_tool
+2026-12-20 14:41:11,767 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+2026-12-20 14:41:11,767 | ERROR | cityguideai.agent | Tool execution failed: places_tool
+Traceback (most recent call last):
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\ai\middleware.py", line 67, in wrap_tool_call
+    result = handler(request)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1082, in execute
+    return self._execute_tool_sync(req, input_type, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1037, in _execute_tool_sync
+    content = _handle_tool_error(e, flag=self._handle_tool_errors)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 456, in _handle_tool_error
+    content = flag(e)  # type: ignore [assignment, call-arg]
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 413, in _default_handle_tool_errors
+    raise e
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 980, in _execute_tool_sync
+    response = tool.invoke(call_args, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 764, in invoke
+    return self.run(tool_input, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1132, in run
+    raise error_to_raise
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1098, in run
+    response = context.run(self._run, *tool_args, **tool_kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\structured.py", line 152, in _run
+    return self.func(*args, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\tools\places_tool.py", line 11, in places_tool
+    return get_places(city)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\services\places.py", line 48, in get_places
+    response.raise_for_status()
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)' for url 'https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-20 14:42:43,426 | INFO | cityguideai.agent | ========== AGENT STARTED ==========
+2026-12-20 14:42:43,433 | INFO | cityguideai.agent | User input: 
+        User city: mumbai
+
+        User question: best place to hangout my sunday with friends and have fun
+        
+2026-12-20 14:42:43,438 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:42:44,116 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:42:44,119 | INFO | cityguideai.agent | Tool requested: places_tool | Arguments: {'city': 'Mumbai'}
+2026-12-20 14:42:44,120 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:42:44,122 | INFO | cityguideai.agent | Tool execution started: places_tool
+2026-12-20 14:42:44,697 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+2026-12-20 14:42:44,699 | ERROR | cityguideai.agent | Tool execution failed: places_tool
+Traceback (most recent call last):
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\ai\middleware.py", line 67, in wrap_tool_call
+    result = handler(request)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1082, in execute
+    return self._execute_tool_sync(req, input_type, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1037, in _execute_tool_sync
+    content = _handle_tool_error(e, flag=self._handle_tool_errors)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 456, in _handle_tool_error
+    content = flag(e)  # type: ignore [assignment, call-arg]
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 413, in _default_handle_tool_errors
+    raise e
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 980, in _execute_tool_sync
+    response = tool.invoke(call_args, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 764, in invoke
+    return self.run(tool_input, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1132, in run
+    raise error_to_raise
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1098, in run
+    response = context.run(self._run, *tool_args, **tool_kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\structured.py", line 152, in _run
+    return self.func(*args, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\tools\places_tool.py", line 11, in places_tool
+    return get_places(city)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\services\places.py", line 48, in get_places
+    response.raise_for_status()
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)' for url 'https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-20 14:45:13,645 | INFO | cityguideai.agent | ========== AGENT STARTED ==========
+2026-12-20 14:45:13,647 | INFO | cityguideai.agent | User input: 
+        User city: mumbai
+
+        User question: best place to hangout my sunday with friends and have fun
+        
+2026-12-20 14:45:13,647 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:45:14,228 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:45:14,238 | INFO | cityguideai.agent | Tool requested: weather_tool | Arguments: {'city': 'Mumbai'}
+2026-12-20 14:45:14,238 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:45:14,243 | INFO | cityguideai.agent | Tool execution started: weather_tool
+2026-12-20 14:45:15,332 | INFO | httpx | HTTP Request: GET https://nominatim.openstreetmap.org/search?q=Mumbai&format=jsonv2&limit=1 "HTTP/1.1 200 OK"
+2026-12-20 14:45:16,303 | INFO | httpx | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=19.054999&longitude=72.8692035&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max&timezone=auto&forecast_days=3 "HTTP/1.1 200 OK"
+2026-12-20 14:45:16,305 | INFO | cityguideai.agent | Tool execution successful: weather_tool | Duration: 2.06s
+2026-12-20 14:45:16,306 | INFO | cityguideai.agent | LLM invocation started
+2026-12-20 14:45:16,897 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 14:45:16,912 | INFO | cityguideai.agent | Tool requested: places_tool | Arguments: {'city': 'Mumbai'}
+2026-12-20 14:45:16,912 | INFO | cityguideai.agent | LLM invocation completed
+2026-12-20 14:45:16,912 | INFO | cityguideai.agent | Tool execution started: places_tool
+2026-12-20 14:45:17,311 | INFO | httpx | HTTP Request: GET https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json "HTTP/1.1 429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+2026-12-20 14:45:17,311 | ERROR | cityguideai.agent | Tool execution failed: places_tool
+Traceback (most recent call last):
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\ai\middleware.py", line 67, in wrap_tool_call
+    result = handler(request)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1082, in execute
+    return self._execute_tool_sync(req, input_type, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 1037, in _execute_tool_sync
+    content = _handle_tool_error(e, flag=self._handle_tool_errors)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 456, in _handle_tool_error
+    content = flag(e)  # type: ignore [assignment, call-arg]
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 413, in _default_handle_tool_errors
+    raise e
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langgraph\prebuilt\tool_node.py", line 980, in _execute_tool_sync
+    response = tool.invoke(call_args, config)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 764, in invoke
+    return self.run(tool_input, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1132, in run
+    raise error_to_raise
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\base.py", line 1098, in run
+    response = context.run(self._run, *tool_args, **tool_kwargs)
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\langchain_core\tools\structured.py", line 152, in _run
+    return self.func(*args, **kwargs)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\tools\places_tool.py", line 11, in places_tool
+    return get_places(city)
+  File "E:\Projects\FastApi\cityguideAi\src\cityguideai\services\places.py", line 48, in get_places
+    response.raise_for_status()
+  File "E:\Projects\FastApi\cityguideAi\.venv\lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)' for url 'https://query.wikidata.org/sparql?query=%0A++++SELECT+DISTINCT%0A++++++++%3Fplace%0A++++++++%3FplaceLabel%0A++++++++%3Fcoordinates%0A++++++++%3Fdescription%0A++++WHERE+%7B%0A%0A++++++++%3Fplace+wdt%3AP131%2A+%3Fcity+%3B%0A+++++++++++++++wdt%3AP625+%3Fcoordinates+.%0A%0A++++++++%3Fcity+rdfs%3Alabel+%22Mumbai%22%40en+.%0A%0A++++++++OPTIONAL+%7B%0A++++++++++++%3Fplace+schema%3Adescription+%3Fdescription+.%0A++++++++++++FILTER%28LANG%28%3Fdescription%29+%3D+%22en%22%29%0A++++++++%7D%0A%0A++++++++SERVICE+wikibase%3Alabel+%7B%0A++++++++++++bd%3AserviceParam+wikibase%3Alanguage+%22en%22.%0A++++++++%7D%0A++++%7D%0A++++LIMIT+30%0A++++&format=json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429

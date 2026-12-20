@@ -1,0 +1,27 @@
+
+# Backend framework
+fastapi
+uvicorn[standard]
+
+# LangChain core
+langchain
+langchain-core
+
+# Gemini integration
+langchain-google-genai
+
+# Groq integration
+langchain-groq
+
+langchain-ollama
+
+# HTTP API calling
+httpx
+requests
+
+# Environment variables
+python-dotenv
+
+# Data validation
+pydantic
+pydantic-settings
